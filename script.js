@@ -42,8 +42,8 @@ function updateUI(){
 
 }
 function deleteItem(params) {
-    confirm("Are you sure you want to delete this task?")
-    if (confirm) {
+    const confirmDel = confirm("Are you sure you want to delete this task?")
+    if (confirmDel) {
         list.splice(params, 1)
         updateUI()
     }else{
